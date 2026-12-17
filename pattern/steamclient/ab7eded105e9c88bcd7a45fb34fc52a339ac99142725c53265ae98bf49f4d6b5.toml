@@ -105,8 +105,8 @@ sig = "48 89 5C 24 08 57 48 83 EC 20 8B D9 E8 ?? ?? ?? ??"
 
 [0x103B52AA]
 name = "ProcessPendingLicenseUpdates"
-rva = "0xABE680"
-sig = "40 55 56 57 48 83 EC ?? 8B B9 ?? ?? ?? ?? 40 32 ED 83 EF ?? 48 8B F1 0F"
+rva = "0xABE950"
+sig = "48 89 4C 24 08 55 53 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 E1 48 81 EC ?? ?? ?? ?? 83 B9 ?? ?? ?? ?? ?? B8"
 
 [0x836FF9F0]
 name = "RecvPkt"
